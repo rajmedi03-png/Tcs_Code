@@ -19,6 +19,15 @@ spring:
       enabled: true
       path: /h2-console
 
+server:
+  port: 8080
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG
+
 jwt:
   secret: A9cGO/EXiG6tgVzaj755Jm7unLkslMxq28bcAdabuj4=
   expiration: 3600000
